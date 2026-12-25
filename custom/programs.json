@@ -1,0 +1,1563 @@
+{
+  "meta": {
+    "university": "НИУ ВШЭ",
+    "campus": "Москва, Санкт-Петербург",
+    "level": "бакалавриат и специалитет",
+    "admission_year": 2026,
+    "source_url": "https://ba.hse.ru/result2026",
+    "source_date": "2026-12-25",
+    "notes": [
+      "Все данные относятся к приему 2026 года. Сохранены 18 исходных московских программ; добавлены все 22 конкурсные позиции таблицы итогов приема Санкт-Петербурга (включая по два направления у двух программ).",
+      "budget_pass_score и paid_pass_score — фактические проходные конкурсные баллы с учетом индивидуальных достижений; для общего конкурса по этим записям три вступительных испытания по 100 баллов плюс до 10 баллов за индивидуальные достижения (максимум 310).",
+      "budget_status: scored — проходной балл опубликован; filled_by_priority — бюджетные места заняты на приоритетном этапе и проходного балла общего конкурса нет; none — бюджетных мест нет.",
+      "paid_status: scored — проходной балл опубликован; none — платных мест нет; not_published — платные места есть, но подтвержденный проходной балл 2026 года не найден (Архитектура, Санкт-Петербург).",
+      "green_wave_score — опубликованный балл «Зеленой волны», отдельный от фактического проходного балла на бюджет; отсутствие поля означает, что порог не установлен или не опубликован для данной конкурсной позиции.",
+      "exams — три группы вступительных испытаний в порядке официальной приоритетности; subjects содержит альтернативные предметы внутри группы (нужно выбрать один), min_score — минимум по выбранному предмету. Математика — профильный ЕГЭ; творческое испытание — внутреннее испытание вуза.",
+      "budget_places — общее количество бюджетных мест, включая квоты; 0 означает отсутствие бюджетных мест. tuition_per_year — стоимость одного учебного года для набора 2026 года, в рублях без скидок.",
+      "Отсутствующие числовые поля удалены, а не заменены нулями: нулевой проходной балл не означает отсутствие конкурса."
+    ],
+    "campuses": [
+      "Москва",
+      "Санкт-Петербург"
+    ],
+    "currency": "RUB",
+    "sources": {
+      "Москва": {
+        "pass_scores": "https://ba.hse.ru/result2026",
+        "green_wave": "https://ba.hse.ru/greenwave",
+        "exams": "https://ba.hse.ru/minkrit",
+        "budget_places": "https://ba.hse.ru/kolmest",
+        "tuition_per_year": "https://ba.hse.ru/price",
+        "individual_achievements": "https://ba.hse.ru/dost"
+      },
+      "Санкт-Петербург": {
+        "pass_scores": "https://spb.hse.ru/ba/statistics2026",
+        "green_wave": "https://spb.hse.ru/ba/spiski",
+        "exams": "https://spb.hse.ru/ba/minimum",
+        "budget_places": "https://spb.hse.ru/ba/statistics2026",
+        "tuition_per_year": "https://spb.hse.ru/ba/fee",
+        "individual_achievements": "https://spb.hse.ru/ba/individual"
+      }
+    }
+  },
+  "programs": [
+    {
+      "program_id": "hse-msk-math",
+      "name": "Математика",
+      "direction_code": "01.03.01",
+      "direction_name": "Математика",
+      "budget_pass_score": 297,
+      "budget_status": "scored",
+      "paid_pass_score": 269,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "физика",
+            "информатика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 65
+        }
+      ],
+      "budget_places": 60,
+      "tuition_per_year": 560000,
+      "program_url": "https://www.hse.ru/ba/math/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-ami",
+      "name": "Прикладная математика и информатика",
+      "direction_code": "01.03.02",
+      "direction_name": "Прикладная математика и информатика",
+      "budget_status": "filled_by_priority",
+      "paid_pass_score": 259,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 195,
+      "tuition_per_year": 1000000,
+      "program_url": "https://www.hse.ru/ba/ami/",
+      "campus": "Москва",
+      "green_wave_score": 305
+    },
+    {
+      "program_id": "hse-msk-data",
+      "name": "Прикладной анализ данных (программа двух дипломов НИУ ВШЭ и Лондонского университета)",
+      "direction_code": "01.03.02",
+      "direction_name": "Прикладная математика и информатика",
+      "budget_status": "none",
+      "paid_pass_score": 207,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика",
+            "физика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 0,
+      "tuition_per_year": 1000000,
+      "program_url": "https://www.hse.ru/ba/data/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-compds",
+      "name": "Компьютерные науки и анализ данных",
+      "direction_code": "01.03.02",
+      "direction_name": "Прикладная математика и информатика",
+      "budget_status": "filled_by_priority",
+      "paid_pass_score": 206,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика",
+            "физика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 10,
+      "tuition_per_year": 640000,
+      "program_url": "https://www.hse.ru/ba/compds/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-am",
+      "name": "Прикладная математика",
+      "direction_code": "01.03.04",
+      "direction_name": "Прикладная математика",
+      "budget_pass_score": 310,
+      "budget_status": "scored",
+      "paid_pass_score": 225,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика",
+            "информатика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 80,
+      "tuition_per_year": 700000,
+      "program_url": "https://www.hse.ru/ba/am/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-physics",
+      "name": "Физика",
+      "direction_code": "03.03.02",
+      "direction_name": "Физика",
+      "budget_pass_score": 274,
+      "budget_status": "scored",
+      "paid_pass_score": 224,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 40,
+      "tuition_per_year": 610000,
+      "program_url": "https://www.hse.ru/ba/physics/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-isct",
+      "name": "Информатика и вычислительная техника",
+      "direction_code": "09.03.01",
+      "direction_name": "Информатика и вычислительная техника",
+      "budget_pass_score": 292,
+      "budget_status": "scored",
+      "paid_pass_score": 206,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика",
+            "информатика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 125,
+      "tuition_per_year": 750000,
+      "program_url": "https://www.hse.ru/ba/isct/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-se",
+      "name": "Программная инженерия",
+      "direction_code": "09.03.04",
+      "direction_name": "Программная инженерия",
+      "budget_pass_score": 297,
+      "budget_status": "scored",
+      "paid_pass_score": 221,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 160,
+      "tuition_per_year": 980000,
+      "program_url": "https://www.hse.ru/ba/se/",
+      "campus": "Москва",
+      "green_wave_score": 300
+    },
+    {
+      "program_id": "hse-msk-dirs",
+      "name": "Проектирование интеллектуальных робототехнических систем",
+      "direction_code": "09.03.04",
+      "direction_name": "Программная инженерия",
+      "budget_status": "filled_by_priority",
+      "paid_pass_score": 211,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика",
+            "физика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 25,
+      "tuition_per_year": 950000,
+      "program_url": "https://www.hse.ru/ba/dirs/",
+      "campus": "Москва",
+      "green_wave_score": 305
+    },
+    {
+      "program_id": "hse-msk-drip",
+      "name": "Дизайн и разработка информационных продуктов",
+      "direction_code": "09.03.04",
+      "direction_name": "Программная инженерия",
+      "budget_status": "none",
+      "paid_pass_score": 212,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 0,
+      "tuition_per_year": 950000,
+      "program_url": "https://www.hse.ru/ba/drip",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-games",
+      "name": "Разработка игр и цифровых продуктов",
+      "direction_code": "09.03.04",
+      "direction_name": "Программная инженерия",
+      "budget_status": "none",
+      "paid_pass_score": 207,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика",
+            "физика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 0,
+      "tuition_per_year": 900000,
+      "program_url": "https://digital.hse.ru/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-is",
+      "name": "Информационная безопасность",
+      "direction_code": "10.03.01",
+      "direction_name": "Информационная безопасность",
+      "budget_pass_score": 298,
+      "budget_status": "scored",
+      "paid_pass_score": 212,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика",
+            "информатика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 80,
+      "tuition_per_year": 800000,
+      "program_url": "https://www.hse.ru/ba/is/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-cosec",
+      "name": "Компьютерная безопасность (специальность)",
+      "direction_code": "10.05.01",
+      "direction_name": "Компьютерная безопасность",
+      "budget_pass_score": 287,
+      "budget_status": "scored",
+      "paid_pass_score": 218,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика",
+            "информатика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 45,
+      "tuition_per_year": 700000,
+      "program_url": "https://www.hse.ru/ba/cosec/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-it",
+      "name": "Цифровые технологии и телекоммуникации",
+      "direction_code": "11.03.02",
+      "direction_name": "Инфокоммуникационные технологии и системы связи",
+      "budget_pass_score": 273,
+      "budget_status": "scored",
+      "paid_pass_score": 198,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика",
+            "информатика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 80,
+      "tuition_per_year": 700000,
+      "program_url": "https://www.hse.ru/ba/it/",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-eda",
+      "name": "Экономика и анализ данных",
+      "direction_code": "38.03.01",
+      "direction_name": "Экономика",
+      "budget_pass_score": 302,
+      "budget_status": "scored",
+      "paid_pass_score": 250,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "обществознание",
+            "информатика",
+            "иностранный язык"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 65
+        }
+      ],
+      "budget_places": 60,
+      "tuition_per_year": 1000000,
+      "program_url": "https://www.hse.ru/ba/eda",
+      "campus": "Москва"
+    },
+    {
+      "program_id": "hse-msk-bi",
+      "name": "Бизнес-информатика",
+      "direction_code": "38.03.05",
+      "direction_name": "Бизнес-информатика",
+      "budget_pass_score": 296,
+      "budget_status": "scored",
+      "paid_pass_score": 216,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 65
+        }
+      ],
+      "budget_places": 100,
+      "tuition_per_year": 1100000,
+      "program_url": "https://www.hse.ru/ba/bi/",
+      "campus": "Москва",
+      "green_wave_score": 300
+    },
+    {
+      "program_id": "hse-msk-dat",
+      "name": "Технологии анализа данных в бизнесе",
+      "direction_code": "38.03.05",
+      "direction_name": "Бизнес-информатика",
+      "budget_pass_score": 293,
+      "budget_status": "scored",
+      "paid_pass_score": 226,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 65
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 1100000,
+      "program_url": "https://www.hse.ru/ba/dat/",
+      "campus": "Москва",
+      "green_wave_score": 300
+    },
+    {
+      "program_id": "hse-msk-ling",
+      "name": "Фундаментальная и компьютерная лингвистика",
+      "direction_code": "45.03.03",
+      "direction_name": "Фундаментальная и прикладная лингвистика",
+      "budget_pass_score": 286,
+      "budget_status": "scored",
+      "paid_pass_score": 210,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика",
+            "информатика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 65
+        }
+      ],
+      "budget_places": 50,
+      "tuition_per_year": 640000,
+      "program_url": "https://www.hse.ru/ba/ling/",
+      "campus": "Москва",
+      "green_wave_score": 300
+    },
+    {
+      "program_id": "hse-spb-appmath",
+      "campus": "Санкт-Петербург",
+      "name": "Прикладная математика и информатика",
+      "direction_code": "01.03.02",
+      "direction_name": "Прикладная математика и информатика",
+      "budget_pass_score": 290,
+      "budget_status": "scored",
+      "paid_pass_score": 243,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 75
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 550000,
+      "program_url": "https://spb.hse.ru/ba/appmath/"
+    },
+    {
+      "program_id": "hse-spb-dataanalytics",
+      "campus": "Санкт-Петербург",
+      "name": "Прикладной анализ данных и искусственный интеллект",
+      "direction_code": "01.03.02",
+      "direction_name": "Прикладная математика и информатика",
+      "budget_pass_score": 289,
+      "budget_status": "scored",
+      "paid_pass_score": 244,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 610000,
+      "program_url": "https://spb.hse.ru/ba/dataanalytics/"
+    },
+    {
+      "program_id": "hse-spb-physics",
+      "campus": "Санкт-Петербург",
+      "name": "Физика",
+      "direction_code": "03.03.02",
+      "direction_name": "Физика",
+      "budget_pass_score": 265,
+      "budget_status": "scored",
+      "paid_pass_score": 216,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "физика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 20,
+      "tuition_per_year": 450000,
+      "program_url": "https://spb.hse.ru/ba/physics/"
+    },
+    {
+      "program_id": "hse-spb-architecture",
+      "campus": "Санкт-Петербург",
+      "name": "Архитектура",
+      "direction_code": "07.03.01",
+      "direction_name": "Архитектура",
+      "budget_status": "none",
+      "paid_status": "not_published",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "творческое испытание"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 0,
+      "tuition_per_year": 740000,
+      "program_url": "https://spb.hse.ru/ba/architecture/"
+    },
+    {
+      "program_id": "hse-spb-ivtech",
+      "campus": "Санкт-Петербург",
+      "name": "Компьютерные технологии, системы и сети",
+      "direction_code": "09.03.01",
+      "direction_name": "Информатика и вычислительная техника",
+      "budget_pass_score": 280,
+      "budget_status": "scored",
+      "paid_pass_score": 218,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 20,
+      "tuition_per_year": 510000,
+      "program_url": "https://spb.hse.ru/ba/ivtech/"
+    },
+    {
+      "program_id": "hse-spb-gamedev",
+      "campus": "Санкт-Петербург",
+      "name": "Программирование и инжиниринг компьютерных игр",
+      "direction_code": "09.03.04",
+      "direction_name": "Программная инженерия",
+      "budget_pass_score": 286,
+      "budget_status": "scored",
+      "paid_pass_score": 250,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 20,
+      "tuition_per_year": 510000,
+      "program_url": "https://spb.hse.ru/ba/gamedev/"
+    },
+    {
+      "program_id": "hse-spb-interbac-econ",
+      "campus": "Санкт-Петербург",
+      "name": "Международная программа по бизнесу и экономике (Экономика)",
+      "direction_code": "38.03.01",
+      "direction_name": "Экономика",
+      "budget_pass_score": 295,
+      "budget_status": "scored",
+      "paid_pass_score": 215,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 630000,
+      "program_url": "https://spb.hse.ru/ba/interbac/"
+    },
+    {
+      "program_id": "hse-spb-interbac-mgmt",
+      "campus": "Санкт-Петербург",
+      "name": "Международная программа по бизнесу и экономике (Менеджмент)",
+      "direction_code": "38.03.02",
+      "direction_name": "Менеджмент",
+      "budget_status": "filled_by_priority",
+      "paid_pass_score": 239,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 630000,
+      "program_url": "https://spb.hse.ru/ba/interbac/"
+    },
+    {
+      "program_id": "hse-spb-economicdata",
+      "campus": "Санкт-Петербург",
+      "name": "Аналитика в экономике",
+      "direction_code": "38.03.01",
+      "direction_name": "Экономика",
+      "budget_pass_score": 302,
+      "budget_status": "scored",
+      "paid_pass_score": 197,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык",
+            "обществознание",
+            "информатика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 60,
+      "tuition_per_year": 590000,
+      "program_url": "https://spb.hse.ru/ba/economicdata/"
+    },
+    {
+      "program_id": "hse-spb-business",
+      "campus": "Санкт-Петербург",
+      "name": "Управление бизнесом",
+      "direction_code": "38.03.02",
+      "direction_name": "Менеджмент",
+      "budget_pass_score": 285,
+      "budget_status": "scored",
+      "paid_pass_score": 219,
+      "paid_status": "scored",
+      "green_wave_score": 290,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык",
+            "обществознание",
+            "информатика"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 60,
+      "tuition_per_year": 590000,
+      "program_url": "https://spb.hse.ru/ba/business/"
+    },
+    {
+      "program_id": "hse-spb-gmu",
+      "campus": "Санкт-Петербург",
+      "name": "Управление и аналитика в государственном секторе",
+      "direction_code": "38.03.04",
+      "direction_name": "Государственное и муниципальное управление",
+      "budget_pass_score": 275,
+      "budget_status": "scored",
+      "paid_pass_score": 205,
+      "paid_status": "scored",
+      "green_wave_score": 279,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "обществознание"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "математика",
+            "иностранный язык",
+            "история"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 50,
+      "tuition_per_year": 490000,
+      "program_url": "https://spb.hse.ru/ba/gmu/"
+    },
+    {
+      "program_id": "hse-spb-bi",
+      "campus": "Санкт-Петербург",
+      "name": "Бизнес-информатика",
+      "direction_code": "38.03.05",
+      "direction_name": "Бизнес-информатика",
+      "budget_pass_score": 294,
+      "budget_status": "scored",
+      "paid_pass_score": 220,
+      "paid_status": "scored",
+      "green_wave_score": 292,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "математика"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "информатика",
+            "обществознание"
+          ],
+          "min_score": 70
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 25,
+      "tuition_per_year": 530000,
+      "program_url": "https://spb.hse.ru/ba/bi/"
+    },
+    {
+      "program_id": "hse-spb-soc",
+      "campus": "Санкт-Петербург",
+      "name": "Социология и социальная информатика",
+      "direction_code": "39.03.01",
+      "direction_name": "Социология",
+      "budget_pass_score": 275,
+      "budget_status": "scored",
+      "paid_pass_score": 190,
+      "paid_status": "scored",
+      "green_wave_score": 279,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "обществознание"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык",
+            "математика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 50,
+      "tuition_per_year": 490000,
+      "program_url": "https://spb.hse.ru/ba/soc/"
+    },
+    {
+      "program_id": "hse-spb-law",
+      "campus": "Санкт-Петербург",
+      "name": "Юриспруденция",
+      "direction_code": "40.03.01",
+      "direction_name": "Юриспруденция",
+      "budget_pass_score": 294,
+      "budget_status": "scored",
+      "paid_pass_score": 188,
+      "paid_status": "scored",
+      "green_wave_score": 298,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "обществознание"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "история",
+            "иностранный язык",
+            "информатика",
+            "математика"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 90,
+      "tuition_per_year": 600000,
+      "program_url": "https://spb.hse.ru/ba/law/"
+    },
+    {
+      "program_id": "hse-spb-political-pol",
+      "campus": "Санкт-Петербург",
+      "name": "Политология и мировая политика (Политология)",
+      "direction_code": "41.03.04",
+      "direction_name": "Политология",
+      "budget_status": "filled_by_priority",
+      "paid_pass_score": 200,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "история"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "обществознание",
+            "иностранный язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 35,
+      "tuition_per_year": 540000,
+      "program_url": "https://spb.hse.ru/ba/political/"
+    },
+    {
+      "program_id": "hse-spb-political-ir",
+      "campus": "Санкт-Петербург",
+      "name": "Политология и мировая политика (Международные отношения)",
+      "direction_code": "41.03.05",
+      "direction_name": "Международные отношения",
+      "budget_pass_score": 286,
+      "budget_status": "scored",
+      "paid_pass_score": 194,
+      "paid_status": "scored",
+      "green_wave_score": 293,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "история"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "обществознание",
+            "иностранный язык",
+            "география"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 25,
+      "tuition_per_year": 540000,
+      "program_url": "https://spb.hse.ru/ba/political/"
+    },
+    {
+      "program_id": "hse-spb-mediacom",
+      "campus": "Санкт-Петербург",
+      "name": "Медиакоммуникации",
+      "direction_code": "42.03.05",
+      "direction_name": "Медиакоммуникации",
+      "budget_pass_score": 287,
+      "budget_status": "scored",
+      "paid_pass_score": 190,
+      "paid_status": "scored",
+      "green_wave_score": 287,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "литература"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "иностранный язык",
+            "обществознание",
+            "история"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 680000,
+      "program_url": "https://spb.hse.ru/ba/mediacom/"
+    },
+    {
+      "program_id": "hse-spb-philology",
+      "campus": "Санкт-Петербург",
+      "name": "Филология",
+      "direction_code": "45.03.01",
+      "direction_name": "Филология",
+      "budget_pass_score": 298,
+      "budget_status": "scored",
+      "paid_pass_score": 197,
+      "paid_status": "scored",
+      "green_wave_score": 295,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "литература"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 25,
+      "tuition_per_year": 470000,
+      "program_url": "https://spb.hse.ru/ba/philology/"
+    },
+    {
+      "program_id": "hse-spb-tld",
+      "campus": "Санкт-Петербург",
+      "name": "Тексты, языки и цифровые инструменты",
+      "direction_code": "45.03.01",
+      "direction_name": "Филология",
+      "budget_pass_score": 287,
+      "budget_status": "scored",
+      "paid_pass_score": 207,
+      "paid_status": "scored",
+      "green_wave_score": 290,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 65
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "литература",
+            "история",
+            "обществознание"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 20,
+      "tuition_per_year": 470000,
+      "program_url": "https://spb.hse.ru/ba/tld/"
+    },
+    {
+      "program_id": "hse-spb-hist",
+      "campus": "Санкт-Петербург",
+      "name": "История",
+      "direction_code": "46.03.01",
+      "direction_name": "История",
+      "budget_pass_score": 267,
+      "budget_status": "scored",
+      "paid_pass_score": 192,
+      "paid_status": "scored",
+      "green_wave_score": 277,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "история"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 30,
+      "tuition_per_year": 470000,
+      "program_url": "https://spb.hse.ru/ba/hist/"
+    },
+    {
+      "program_id": "hse-spb-designs",
+      "campus": "Санкт-Петербург",
+      "name": "Дизайн",
+      "direction_code": "54.03.01",
+      "direction_name": "Дизайн",
+      "budget_pass_score": 291,
+      "budget_status": "scored",
+      "paid_pass_score": 210,
+      "paid_status": "scored",
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "творческое испытание"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "литература"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 20,
+      "tuition_per_year": 740000,
+      "program_url": "https://spb.hse.ru/ba/designs/"
+    },
+    {
+      "program_id": "hse-spb-oriental",
+      "campus": "Санкт-Петербург",
+      "name": "Востоковедение",
+      "direction_code": "58.03.01",
+      "direction_name": "Востоковедение и африканистика",
+      "budget_pass_score": 283,
+      "budget_status": "scored",
+      "paid_pass_score": 187,
+      "paid_status": "scored",
+      "green_wave_score": 283,
+      "exams": [
+        {
+          "priority": 1,
+          "subjects": [
+            "история"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 2,
+          "subjects": [
+            "иностранный язык"
+          ],
+          "min_score": 60
+        },
+        {
+          "priority": 3,
+          "subjects": [
+            "русский язык"
+          ],
+          "min_score": 60
+        }
+      ],
+      "budget_places": 35,
+      "tuition_per_year": 510000,
+      "program_url": "https://spb.hse.ru/ba/oriental/"
+    }
+  ]
+}
